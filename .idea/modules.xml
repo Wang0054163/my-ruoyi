@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/my-ruoyi.iml" filepath="$PROJECT_DIR$/my-ruoyi.iml" />
+      <module fileurl="file://$PROJECT_DIR$/my-ruoyi-dependencies/my-ruoyi-dependencies.iml" filepath="$PROJECT_DIR$/my-ruoyi-dependencies/my-ruoyi-dependencies.iml" />
+      <module fileurl="file://$PROJECT_DIR$/my-ruoyi-framework/my-ruoyi-framework.iml" filepath="$PROJECT_DIR$/my-ruoyi-framework/my-ruoyi-framework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/my-ruoyi-module-login/my-ruoyi-module-login.iml" filepath="$PROJECT_DIR$/my-ruoyi-module-login/my-ruoyi-module-login.iml" />
+      <module fileurl="file://$PROJECT_DIR$/my-ruoyi-server/my-ruoyi-server.iml" filepath="$PROJECT_DIR$/my-ruoyi-server/my-ruoyi-server.iml" />
+      <module fileurl="file://$PROJECT_DIR$/my-ruoyi-ui/my-ruoyi-ui.iml" filepath="$PROJECT_DIR$/my-ruoyi-ui/my-ruoyi-ui.iml" />
+      <module fileurl="file://$PROJECT_DIR$/mysql/mysql.iml" filepath="$PROJECT_DIR$/mysql/mysql.iml" />
+    </modules>
+  </component>
+</project>
